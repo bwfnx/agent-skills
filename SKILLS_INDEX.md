@@ -13,6 +13,7 @@ Any duplicate skill folders outside `skills/` should be treated as legacy copies
 | `transcript-to-action-plan-email` | Transcript To Action Plan Email | v1.0 | `skills/transcript-to-action-plan-email/` | Active | Converts SBDC meeting transcripts into NeoSerra-ready follow-up emails plus a follow-up menu |
 | `competitive-research-analyst` | Competitive Research Analyst | v1.0 | `skills/competitive-research-analyst/` | Draft | Web-first competitive research skill for small businesses with mandatory current open-source competitor analysis |
 | `sbdc-repo-readme` | SBDC Repo README | v1.0 | `skills/sbdc-repo-readme/` | Active | House-style GitHub README for SBDC repos: branded banner, before/after hero, highlights strip, light/dark images rendered from HTML |
+| `career-coach` | Career Coach | v1.0 | `skills/career-coach/` | Active | Career paths, fit checks, semi-retirement runway, rehearsal, and bios grounded in a personality profile |
 | `sbdc-workshops` | SBDC Workshops | v1.3 | [bwfnx/sbdc-toolkit](https://github.com/bwfnx/sbdc-toolkit/tree/main/skills/sbdc-workshops) | Moved | Rebuilds an SBDC class as a branded reveal deck, QR worksheet form, and automatic follow-up email |
 
 ## Suggested metadata to maintain over time
