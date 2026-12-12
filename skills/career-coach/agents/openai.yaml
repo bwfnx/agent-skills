@@ -1,0 +1,10 @@
+version: "1"
+interface:
+  display_name: "Career Coach"
+  short_description: "Career paths, fit checks, and semi-retirement planning grounded in your personality profile"
+  icon: "compass"
+  accent_color: "#1F6FEB"
+behavior:
+  tool_preferences:
+    - file_search
+    - web

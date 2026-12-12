@@ -1,7 +1,7 @@
 {
   "repo": "agent-skills",
   "canonical_root": "skills/",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-04",
   "skills": [
     {
       "slug": "transcript-to-action-plan-email",
@@ -61,6 +61,21 @@
       "packaged_zip_generated": false,
       "approved_for_sharing": false,
       "notes": "Captured from the 2026-10-15 bwfnx/sbdc-toolkit README rebuild. Reference output: https://github.com/bwfnx/sbdc-toolkit"
+    },
+    {
+      "slug": "career-coach",
+      "display_name": "Career Coach",
+      "version": "v1.0",
+      "status": "active",
+      "owner": "BW Mason",
+      "canonical_path": "skills/career-coach/",
+      "target_workspaces": [
+        "personal",
+        "umd-enterprise"
+      ],
+      "packaged_zip_generated": false,
+      "approved_for_sharing": false,
+      "notes": "DIY replacement for paid career platforms. Reads a markdown career profile (Big Five, Holland, MBTI, Enneagram, DISC). Modes: paths, fit check, runway, rehearse, write."
     }
   ]
 }
